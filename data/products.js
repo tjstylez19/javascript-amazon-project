@@ -70,7 +70,7 @@ function logThis() {
 }
 
 logThis.call('hello')
-*/
+*/                                            
 
 export const products = [
   {
