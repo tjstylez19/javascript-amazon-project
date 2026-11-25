@@ -14,6 +14,7 @@ export function renderOrderSummary () {
 
         const matchingProduct = getProduct(productId);
 
+
         const deliveryOptionId = cartItem.deliveryOptionId;
 
         const  deliveryOption = getDeliveryOption(deliveryOptionId)
@@ -24,8 +25,6 @@ export function renderOrderSummary () {
             const dateString = deliveryDate.format(
                 'dddd, MMMM, D'
             );
-
-
         
 
 
@@ -141,4 +140,5 @@ export function renderOrderSummary () {
         })
     })
 }
+
 
